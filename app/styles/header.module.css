@@ -1,0 +1,73 @@
+/* BLACK TOP STRIP */
+.announcement {
+  background: black;
+  color: #ff4d4d;
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  font-size: 12px;
+  padding: 8px 0;
+}
+
+/* MAIN HEADER */
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 22px 48px;
+}
+
+/* LEFT */
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.symbol {
+  width: 28px;
+  height: 28px;
+}
+
+/* LOGO */
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* RIGHT ICONS */
+.right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 22px;
+  font-size: 16px;
+}
+
+.lang {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.arrow {
+  font-size: 10px;
+  margin-top: 2px;
+}
+
+/* NAV BAR */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.nav a {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+}

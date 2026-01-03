@@ -1,0 +1,10 @@
+.filters {
+  width: 240px;
+  border-right: 1px solid #eee;
+}
+
+.filterItem {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}

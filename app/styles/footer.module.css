@@ -1,0 +1,204 @@
+.footer {
+  background: #000;
+  color: #fff;
+  padding: 60px 80px;
+  font-size: 13px;
+}
+
+/* ===================== TOP SECTION ===================== */
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 120px;
+}
+
+.newsletter {
+  max-width: 420px;
+}
+
+.newsletter h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.newsletter p {
+  margin-bottom: 18px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+.subscribe {
+  display: flex;
+  gap: 12px;
+}
+
+.subscribe input {
+  padding: 12px;
+  width: 260px;
+  border: none;
+  font-size: 13px;
+}
+
+.subscribe button {
+  padding: 12px 18px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.contact {
+  max-width: 300px;
+}
+
+.contact h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  margin: 6px 0;
+  font-size: 13px;
+}
+
+.currencyTitle {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.currency {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+.flag {
+  background: #fff;
+  color: #000;
+  font-size: 10px;
+  padding: 4px 6px;
+  border-radius: 2px;
+}
+
+.currencyNote {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: #aaa;
+}
+
+/* ===================== DIVIDER ===================== */
+
+.divider {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 40px 0;
+}
+
+/* ===================== BOTTOM SECTION ===================== */
+
+.bottom {
+  display: grid;
+  grid-template-columns: 1.2fr 1.2fr 1fr;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+.bottom h4 {
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.bottom ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bottom li {
+  margin-bottom: 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* ===================== SOCIAL & PAYMENTS ===================== */
+
+.socialColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+.social {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.socialIcon {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.acceptsTitle {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.payments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.payment {
+  background: #fff;
+  color: #000;
+  font-size: 11px;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+/* ===================== COPYRIGHT ===================== */
+
+.copy {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* ===================== MOBILE ===================== */
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .top {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .subscribe {
+    flex-direction: column;
+  }
+
+  .subscribe input {
+    width: 100%;
+  }
+
+  .bottom {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
